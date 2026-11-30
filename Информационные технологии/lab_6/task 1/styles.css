@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #2A7B9B 0%, #57c785 50%, #edd553 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.weather-content {
+    background: #fff; 
+    width: 100%;
+    max-width: 500px;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2); 
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.current-weather {
+    text-align: center;
+}
+h1 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+.current-weather-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.current-weather-icon {
+    font-size: 3.5rem;
+}
+.current-weather-text {
+    font-size: 3.5rem;
+    color: #238a89;
+    font-weight: 700;
+}
+.current-weather-dopinfo {
+    color: #c0385c;
+    font-size: 1.1rem;
+}
+.forecast-title {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #c9e16b;
+    padding-bottom: 10px;
+}
+.forecast-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 12px;
+}
+
+.forecast-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f9fa;
+    padding: 15px 20px;
+    border-radius: 12px;
+    border-left: 4px solid #57c785; 
+    transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.forecast-card:hover {
+    transform: translateY(-3px); 
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+.forecast-day {
+    width: 40px;
+    font-weight: 600;
+    color: #34495e;
+}
+.forecast-icon {
+    font-size: 1.5rem;
+}
+.forecast-text {
+    font-weight: 600;
+    color: #2c3e50;
+}
+@media (min-width: 600px) {
+    .forecast-grid {
+        grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+        gap: 10px;
+    }
+    .forecast-card {
+        flex-direction: column;
+        padding: 20px 10px;
+        gap: 12px;
+        text-align: center;
+        border-left: none;
+        border-top: 4px solid #57c785; 
+    }
+    .forecast-day {
+        width: auto;
+    }
+}
