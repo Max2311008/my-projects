@@ -1,0 +1,227 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+.page {
+    display: grid;
+    min-height: 100vh;
+    grid-template-areas:
+        "header"
+        "layout"
+        "footer";
+    grid-template-rows: auto 1fr auto;
+}
+
+.page__header { grid-area: header; }
+.page__container { grid-area: layout; }
+.page__footer { grid-area: footer; }
+
+
+.layout {
+    display: grid;
+    grid-template-areas:
+        "main"
+        "weather";
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.layout__main { grid-area: main; }
+.layout__weather { grid-area: weather; }
+
+.layout__sidebar { 
+    grid-area: sidebar;
+    display: none; 
+}
+
+.header {
+    background: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.header__burger {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #333;
+}
+
+.header__logo {
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: #2980b9;
+}
+.header__profile {
+    background: #0284c7;
+    border-radius: 10px;
+    color: orange;
+    transition: transform 0.3s ease, background 1s ease, box-shadow 0.3s ease;
+}
+.header__profile:hover {
+     transform: translateY(-3px); 
+     background: #0c3652;
+     color: greenyellow;
+}
+
+.news__title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.news__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.news-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card__badge {
+    align-self: flex-start;
+    background: #e0f2fe;
+    color: #0284c7;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.news-card__title {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.news-card__desc {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.news-card__date {
+    margin-top: auto;
+    font-size: 0.85rem;
+    color: #999;
+}
+
+/* Виджет погоды */
+.weather-widget {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.weather-widget__title {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.weather-widget__temp {
+    display: block;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1;
+    margin: 10px 0;
+}
+
+.weather-widget__details {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    color: #777;
+}
+
+@media (min-width: 768px) {
+    .layout {
+        grid-template-areas:
+            "sidebar main weather";
+        grid-template-columns: 220px 1fr 220px; 
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .layout__sidebar {
+        display: block;
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        height: fit-content;
+    }
+
+    .sidebar__title {
+        font-size: 1.1rem;
+        margin-bottom: 15px;
+        color: #2c3e50;
+    }
+
+    .sidebar__list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .sidebar__link {
+        text-decoration: none;
+        color: #555;
+        font-weight: 500;
+        display: block;
+        padding: 8px 12px;
+        border-radius: 6px;
+        transition: background 0.3s;
+    }
+
+    .sidebar__link:hover {
+        background: #f0f2f5;
+    }
+
+    .sidebar__link--active {
+        background: #e0f2fe;
+        color: #0284c7;
+    }
+
+    .news__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .layout {
+        grid-template-columns: 250px 1fr 250px;
+        gap: 30px;
+    }
+}
