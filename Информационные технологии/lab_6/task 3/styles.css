@@ -1,0 +1,244 @@
+/* CSS-переменные  */
+:root {
+    --bg-body: #0f172a;
+    --bg-panel: #1e293b;
+    --text-main: #e2e8f0;
+    --text-muted: #94a3b8;
+    --accent: #3b82f6;
+    --border: #334155;
+    --terminal-bg: #000000;
+    --terminal-text: #00ff00;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    min-height: 100vh;
+}
+
+/* Каркас страницы (Grid)  */
+.dashboard {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+}
+
+.header {
+    background: var(--bg-panel);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.header__logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.header__status {
+    color: #10b981; 
+    font-size: 0.9rem;
+}
+
+/* Сетка макета (Mobile First) */
+.dashboard__layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+        "main"
+        "sidebar";
+    gap: 20px;
+    padding: 20px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    display: none;
+}
+
+.main-content {
+    grid-area: main;
+}
+
+.main-content__title {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    margin-bottom: 20px;
+}
+
+.widgets-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.widget {
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.widget__title {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.widget {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.widget:nth-child(1) { animation-delay: 0.1s; }
+.widget:nth-child(2) { animation-delay: 0.3s; }
+.widget:nth-child(3) { animation-delay: 0.5s; }
+
+/* График на CSS */
+.chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    height: 120px;
+    padding-top: 10px;
+}
+
+.chart__bar {
+    flex: 1;
+    background: var(--accent);
+    border-radius: 4px 4px 0 0;
+    transition: height 0.3s ease;
+}
+
+.chart__bar:hover {
+    background: #60a5fa;
+}
+
+/* Логи  */
+.logs {
+    list-style: none;
+}
+
+.logs__item {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+.logs__item:last-child {
+    border-bottom: none;
+}
+
+/* Терминал (Черный блок) */
+.terminal {
+    background: var(--terminal-bg);
+    color: var(--terminal-text);
+    padding: 15px;
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.terminal__output {
+    color: #a3a3a3;
+}
+
+.terminal__cursor {
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+/*  Адаптивность (Планшеты и ПК)  */
+@media (min-width: 768px) {
+    .dashboard__layout {
+        /* Сложный макет с сайдбаром */
+        grid-template-columns: 220px 1fr;
+        grid-template-areas: "sidebar main";
+    }
+
+    /* Показываем сайдбар */
+    .sidebar {
+        display: block;
+        background: var(--bg-panel);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 20px;
+        height: fit-content;
+    }
+
+    .sidebar__title {
+        font-size: 1.1rem;
+        margin-bottom: 15px;
+    }
+
+    .sidebar__list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .sidebar__link {
+        text-decoration: none;
+        color: var(--text-main);
+        padding: 8px 12px;
+        border-radius: 6px;
+        display: block;
+    }
+
+    .sidebar__link--active {
+        background: var(--accent);
+        color: #fff;
+    }
+    
+    .widgets-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .widget--terminal {
+        grid-column: span 2;
+    }
+}
+
+@media (min-width: 1024px) {
+    .widgets-grid {
+        /* Используем max-content для терминала, min-content для графиков */
+        grid-template-columns: 1fr minmax(300px, max-content);
+        grid-template-rows: auto auto;
+    }
+
+    .widget--chart { grid-column: 1; grid-row: 1; }
+    .widget--logs { grid-column: 1; grid-row: 2; }
+    
+    .widget--terminal {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        width: max-content; 
+        min-width: min-content;
+    }
+}
