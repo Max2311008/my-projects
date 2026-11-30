@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новостной дашборд - Средний уровень</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+    <header class="page__header header">
+        <button class="header__burger" aria-label="Меню">☰</button>
+        <div class="header__logo">Новостная лента</div>
+        <div class="header__profile">Профиль</div>
+    </header>
+
+    <div class="page__container layout">
+        
+        <aside class="layout__sidebar sidebar">
+            <nav class="sidebar__nav">
+                <h2 class="sidebar__title">Рубрики</h2>
+                <ul class="sidebar__list">
+                    <li class="sidebar__item">
+                        <a href="#" class="sidebar__link sidebar__link--active">Все новости</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="#" class="sidebar__link">Технологии</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="#" class="sidebar__link">Наука</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="#" class="sidebar__link">Спорт</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="layout__main news">
+            <h1 class="news__title">Главные новости</h1>
+            <div class="news__grid">
+                <article class="news-card">
+                    <div class="news-card__badge">Технологии</div>
+                    <h2 class="news-card__title">Прорыв в области ИИ</h2>
+                    <p class="news-card__desc">Новая модель превзошла все ожидания и показала результаты, близкие к человеческим.</p>
+                    <span class="news-card__date">12 марта 2026</span>
+                </article>
+                <article class="news-card">
+                    <div class="news-card__badge">Наука</div>
+                    <h2 class="news-card__title">Запуск исследовательской ракеты</h2>
+                    <p class="news-card__desc">Успешный старт с космодрома открывает новые горизонты для изучения дальнего космоса.</p>
+                    <span class="news-card__date">11 сентябрь 2025</span>
+                </article>
+                <article class="news-card">
+                    <div class="news-card__badge">Экономика</div>
+                    <h2 class="news-card__title">Курс валют стабилизировался</h2>
+                    <p class="news-card__desc">После недельного скачка доллар вернулся к привычным значениям, эксперты прогнозируют спокойствие.</p>
+                    <span class="news-card__date">10 февраля 2026</span>
+                </article>
+                <article class="news-card">
+                    <div class="news-card__badge">Политика</div>
+                    <h2 class="news-card__title">Принят новый законопроект</h2>
+                    <p class="news-card__desc">Парламент одобрил инициативу, направленную на поддержку малого бизнеса в регионах.</p>
+                    <span class="news-card__date">10 мая 2026</span>
+                </article>
+            </div>
+        </main>
+
+        <aside class="layout__weather weather-widget">
+            <h2 class="weather-widget__title">Погода</h2>
+            <div class="weather-widget__info">
+                <span class="weather-widget__temp">-11°</span>
+                <span class="weather-widget__desc">🌨️СНЕГ🌨️</span>
+            </div>
+            <div class="weather-widget__details">
+                <span>Ветер: 3 м/с</span><br>
+                <span>Влажность: 45%</span>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer class="page__footer footer">
+        <p>&copy; 2026 Новостная лента. Все права защищены.</p>
+    </footer>
+</body>
+</html>
