@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель управления сервером</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard">
+    <!-- Шапка -->
+    <header class="dashboard__header header">
+        <div class="header__logo">Server Admin</div>
+        <div class="header__status">Online</div>
+    </header>
+
+    <!-- создание Сайдбара и Контента -->
+    <div class="dashboard__layout">
+        
+        <!-- Сайдбар, которых скрыт для мобилок -->
+        <aside class="sidebar">
+            <h2 class="sidebar__title">Меню</h2>
+            <ul class="sidebar__list">
+                <li><a href="#" class="sidebar__link sidebar__link--active">Дашборд</a></li>
+                <li><a href="#" class="sidebar__link">Терминал</a></li>
+                <li><a href="#" class="sidebar__link">Логи</a></li>
+            </ul>
+        </aside>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+            <h1 class="main-content__title">Обзор системы</h1>
+            
+            <!-- Сетка виджетов -->
+            <div class="widgets-grid">
+                
+                <!-- График нагрузки сервера -->
+                <div class="widget widget--chart">
+                    <h2 class="widget__title">CPU Load</h2>
+                    <div class="chart">
+                        <div class="chart__bar" style="height: 40%;"></div>
+                        <div class="chart__bar" style="height: 75%;"></div>
+                        <div class="chart__bar" style="height: 50%;"></div>
+                        <div class="chart__bar" style="height: 90%;"></div>
+                        <div class="chart__bar" style="height: 60%;"></div>
+                    </div>
+                </div>
+
+                <!-- Логи -->
+                <div class="widget widget--logs">
+                    <h2 class="widget__title">Последние логи</h2>
+                    <ul class="logs">
+                        <li class="logs__item">[INFO] Backup completed</li>
+                        <li class="logs__item">[WARN] High memory usage</li>
+                        <li class="logs__item">[INFO] User admin logged in</li>
+                    </ul>
+                </div>
+
+                <!-- Терминал для пользования сервером -->
+                <div class="widget widget--terminal">
+                    <h2 class="widget__title">Терминал</h2>
+                    <div class="terminal">
+                        <p>root@server:~# uptime</p>
+                        <p class="terminal__output">10:50:01 up 45 days, load average: 0.15</p>
+                        <p>root@server:~# <span class="terminal__cursor">_</span></p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>
