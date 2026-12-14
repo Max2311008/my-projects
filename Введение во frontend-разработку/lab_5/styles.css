@@ -30,13 +30,13 @@ img {
 }
 .foto {
     display: flex;
-    flex-direction: column;      /* текст сверху, фото снизу */
-    align-items: flex-start;     /* фото слева */
+    flex-direction: column;     
+    align-items: flex-start;    
     gap: 1rem;
     width: 100%;
-    max-width: 450px;            /* ограничение ширины */
+    max-width: 450px;            
     height: auto;
-    margin: 0 0 1rem 0;          /* убираем центрирование, оставляем левый край */
+    margin: 0 0 1rem 0;         
     border-radius: var(--radius);
 }
 body {
@@ -346,7 +346,7 @@ footer   { grid-area: footer; }
     }
 
     nav ul {
-        grid-template-columns: 1fr; /* одна колонка — текст не вылезает */
+        grid-template-columns: 1fr; 
     }
 
     .one {
@@ -388,12 +388,12 @@ ul, ol {
         align-items: center;
     }
     
-    /* Скрываем боковую панель на телефонах (требование повышенного уровня) */
+   
     .aside-rt {
         display: none;
     }
     
-    /* Уменьшаем шрифты и отступы */
+   
     body {
         padding: 0.6rem;
         font-size: 0.95rem;
