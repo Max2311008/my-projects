@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Группа</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+    <header>
+        <div>
+            <h1>Моя учебная группа</h1>
+            <i><b>Тут будут показаны персоны, с которыми я буду вместе при любых обстоятельствах</b></i>
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">Обо мне</a></li>
+            <li><a href="friends.html">Друзья</a></li>
+            <li><a href="hobbies.html">Увлечения</a></li>
+            <li><a href="group.html">Группа</a></li>
+        </ul>
+        <p><i><b>Навигация по странице:</b></i></p>
+        <ul>
+            <li><a href="#about-group">О моей группе</a></li>
+            <li><a href="#list-students">Список студентов</a></li>
+            <li><a href="#schedule">Расписание</a></li>
+            <li><a href="#registration">Регистрация</a></li>
+            <li><a href="#info-group">Информация о группе</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="about-group">
+            <h2>О моей учебной группе</h2>
+            <img id="logo" src="https://pic.rtbcdn.ru/user/b2/7b/b27b91e54d65246349269a7f36d9abc4.jpg" alt="ОБНОВИ ПК">
+            <div>
+                <p>Я учусь в группе <strong>ПИЖ-б-о-26-1</strong>.<br>В моей группе много талантливых студентов, которые пытаются добиться высоких результатов в сфере IT.</p>
+            </div>
+        </section>
+
+        <section id="list-students">
+            <div>
+                <h3>Список студентов ПИЖ-б-о-26-1</h3>
+                <ul>
+                    <li>Антонова Анна Сергеевна</li>
+                    <li>Бабаян Артём Артёмович</li>
+                    <li>Бахов Тамерлан Алимович</li>
+                    <li>Бирюков Егор Александрович</li>
+                    <li>Головко Денис Григорьевич</li>
+                    <li>Дерябин Иван Евгеньевич</li>
+                    <li>Згонников Иван Андреевич</li>
+                    <li>Ивлев Владислав Антонович</li>
+                    <li>Инюшкин Иван Юрьевич</li>
+                    <li>Исаков Рауф Шамседдин оглы</li>
+                    <li>Киркачев Максим Евгеньевич</li>
+                    <li>Ковалёв Вадим Евгеньевич</li>
+                    <li>Кучеров Максим Александрович</li>
+                    <li>Литовка Николай Николаевич</li>
+                    <li>Лоиков Владислав Сергеевич</li>
+                    <li>Лоскутова Варвара Сергеевна</li>
+                    <li>Мартиросов Владимир Самвелович</li>
+                    <li>Марьевская Диана Дмитриевна</li>
+                    <li>Мирошников Артём Александрович</li>
+                    <li>Рахманов Тамерлан Тарлан оглы</li>
+                    <li>Сапронова Пелагея Дмитриевна</li>
+                    <li>Стерликов Егор Ильич</li>
+                    <li>Ташулин Юрий Вячеславович</li>
+                    <li>Цоколов Станислав Сергеевич</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="students-cards">
+            <h3>Студенты группы (карточки)</h3>
+            <div class="grid-card">
+                <div class="student-card">Антонова Анна</div>
+                <div class="student-card">Бабаян Артём</div>
+                <div class="student-card">Бахов Тамерлан</div>
+                <div class="student-card">Бирюков Егор</div>
+                <div class="student-card">Головко Денис</div>
+                <div class="student-card">Дерябин Иван</div>
+                <div class="student-card">Згонников Иван</div>
+                <div class="student-card">Ивлев Владислав</div>
+                <div class="student-card">Инюшкин Иван</div>
+                <div class="student-card">Исаков Рауф</div>
+                <div class="student-card">Киркачев Максим</div>
+                <div class="student-card">Ковалёв Вадим</div>
+                <div class="student-card">Кучеров Максим</div>
+                <div class="student-card">Литовка Николай</div>
+                <div class="student-card">Лоиков Владислав</div>
+                <div class="student-card">Лоскутова Варвара</div>
+                <div class="student-card">Мартиросов Владимир</div>
+                <div class="student-card">Марьевская Диана</div>
+                <div class="student-card">Мирошников Артём</div>
+                <div class="student-card">Рахманов Тамерлан</div>
+                <div class="student-card">Сапронова Пелагея</div>
+                <div class="student-card">Стерликов Егор</div>
+                <div class="student-card">Ташулин Юрий</div>
+                <div class="student-card">Цоколов Станислав</div>
+            </div>
+        </section>
+
+        <section id="schedule">
+            <h2>Расписание занятий</h2>
+
+            <table id="schedule-table">
+                <caption>Расписание ПИЖ-б-о-26-1</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">День</th>
+                        <th scope="col">Время</th>
+                        <th scope="col">Предмет</th>
+                        <th scope="col">Ауд.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="rowgroup" rowspan="2">Пн</th>
+                        <td>13:20</td>
+                        <td>Английский язык</td>
+                        <td>9-509Б</td>
+                    </tr>
+                    <tr>
+                        <td>15:00</td>
+                        <td>Введение во frontend разработку</td>
+                        <td>9-307</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="rowgroup" rowspan="4">Вт</th>
+                        <td>08:00</td>
+                        <td>Физическая культура и спорт</td>
+                        <td>9-302</td>
+                    </tr>
+                    <tr>
+                        <td>09:40</td>
+                        <td>Алгебра</td>
+                        <td>22-117</td>
+                    </tr>
+
+                    <tr>
+                        <td>11:20</td>
+                        <td>Введение в математический анализ</td>
+                        <td>9-102</td>
+                    </tr>
+                     <tr>
+                        <td>13:20</td>
+                        <td>История России</td>
+                        <td>9-2А</td>
+                    </tr>
+                     <tr>
+                       <th scope="rowgroup" rowspan="2">Ср</th>
+                        <td>15:00</td>
+                        <td>Введение в программирование и алгоритмы</td>
+                        <td>22-409</td>
+                    </tr>
+                    <tr>
+                        <td>16:50</td>
+                        <td>История России</td>
+                        <td>9-519А</td>
+                    </tr>
+                    <tr>
+                        <th scope="rowgroup" rowspan="2">Чт</th>
+                        <td>09:40</td>
+                        <td>Информационные технологии и программирование</td>
+                        <td>9-425</td>
+                    </tr>
+                    <tr>
+                        <td>11:20</td>
+                        <td>Введение в математический анализ</td>
+                        <td>9-428А</td>
+                    </tr>
+                    <tr>
+                        <th scope="rowgroup" rowspan="2">Пт</th>
+                        <td>16:50</td>
+                        <td>Введение в DevOps</td>
+                        <td>ВКС</td>
+                    </tr>
+                    <tr>
+                        <td>18:30</td>
+                        <td>Введение в DevOps</td>
+                        <td>ВКС</td>
+                    </tr>
+                    <tr>
+                    <th scope="rowgroup" rowspan="1">Сб</th>
+                        <td>15:00</td>
+                        <td>Проектная деятельность</td>
+                        <td>ВКС</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Всего пар:</td>
+                        <td>13</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="registration">
+            <h2>Регистрация</h2>
+            <form action="#" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>Личные данные</legend>
+                    <p><label for="fn">Имя:</label>
+                       <input type="text" id="fn" name="firstname" required minlength="2"></p>
+                    <p><label for="ln">Фамилия:</label>
+                       <input type="text" id="ln" name="lastname" required minlength="2"></p>
+                    <p><label for="bd">Дата рождения:</label>
+                       <input type="date" id="bd" name="birthdate" required></p>
+                    <p>Пол:
+                       <label><input type="radio" name="gender" value="m" required> Мужской</label>
+                       <label><input type="radio" name="gender" value="f"> Женский</label></p>
+                    <p><label for="country">Страна:</label>
+                       <select id="country" name="country" required>
+                           <option value="">Выберите</option>
+                           <option>Россия</option>
+                           <option>Казахстан</option>
+                           <option>Германия</option>
+                       </select></p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Безопасность</legend>
+                    <p><label for="pw">Пароль:</label>
+                       <input type="password" id="pw" name="password" required minlength="6"></p>
+                    <p><label for="pw2">Подтверждение:</label>
+                       <input type="password" id="pw2" name="password2" required minlength="6"></p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Дополнительно</legend>
+                    <p><label for="photo">Фото:</label>
+                       <input type="file" id="photo" name="photo" accept="image/*"></p>
+                    <p><input type="checkbox" id="agree" name="agree" required>
+                       <label for="agree">Согласен с правилами</label></p>
+                    <button type="submit">Зарегистрироваться</button>
+                    <button type="reset">Сбросить</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <article>
+            <div>
+                <h4>Староста группы</h4>
+                <p><em>Антонова Анна</em></p>
+            </div>
+        </article>
+
+        <aside id="info-group">
+            <div>
+                <h4>Информация о группе</h4>
+                <dl>
+                    <dt><b>Номер моей учебной группы</b></dt>
+                    <dd><i><b>ПИЖ-б-о-26-1</b></i></dd>
+                    <dt><b>Староста</b></dt>
+                    <dd><i><b>Антонова Анна</b></i></dd>
+                    <dt><b>Количество студентов</b></dt>
+                    <dd><i><b>24</b></i></dd>
+                </dl>
+            </div>
+        </aside>
+    </main>
+
+    <aside class="aside-rt">
+        <h3>Мои все контакты</h3>
+        <ul>
+            <li><a href="https://t.me/Maxk7erby" target="_blank">Телеграм</a></li>
+            <li><a href="https://max.ru/u/f9LHodD0cOKMyT-k2QMI7de5b2y-62Y87FgGY-yaeaStyH9A6fHM_HCtBzA" target="_blank">MAX</a></li>
+            <li><a href="https://vk.ru/id853755627" target="_blank">ВКонтакте</a></li>
+            <li><a href="https://github.com/Max2311008" target="_blank">GitHub</a></li>
+            <li><a href="https://www.tiktok.com/@k7erby?_r=1&_t=ZS-9BYglitTNG2" target="_blank">TikTok</a></li>
+        </ul>
+    </aside>
+
+    <footer>@ 2026 г, все права защищены</footer>
+</div>
+</body>
+</html>
